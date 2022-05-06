@@ -27,6 +27,7 @@ Along these lines, we have a couple options when it comes to allowing the chosen
 It goes without saying that each of these options have their benefits and drawbacks which (we will discuss below) so the primary criteria we will use to evaluate these options will be as follows:
 
 | Criteria      | Question to answer                                                                                                                                                                                                                                    | Scale |
+|---------------|-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|-------|
 | Documentation | What is the availability of technical documentation available for the specified approach? What is the quality of that documentation?                                                                                                                  | 1-10  |
 | Flexibility   | How much flexibility does the option allow for making changes and adapting to new information when we get feedback from users, etc.?                                                                                                                  | 1-10  |
 | Maturity      | How long has the project been in development? Will we run into issues that arise as a result of the project not having seen much use?                                                                                                                 | 1-10  |
@@ -56,6 +57,7 @@ A quick example, for documentation of a REST API the score could reasonably come
 Given AaC definitions are represented using YAML - it would make sense to use a `CustomTextEditor` for our custom editor implementation so we can take advantage of the functionality already provided by VSCode and so we don't have to come up with a new data model for the VSCode representation.
 
 | Documentation | Flexibility | Maturity | Complexity |
+|---------------|-------------|----------|------------|
 | 8             | 8           | 9        | M          |
 
 1.  Resources
@@ -76,6 +78,7 @@ Given AaC definitions are represented using YAML - it would make sense to use a 
 ## Standard REST API<a id="sec-1-2"></a>
 
 | Documentation | Flexibility | Maturity | Complexity |
+|---------------|-------------|----------|------------|
 | 9             | 10          | 10       | L          |
 
 REST APIs are ubiquitous in software engineering and possibly the most common approach used when implementing a client-server application. It's clear, then, why implementing a REST API might be an attractive option. To implement a REST API with Python, we can use a variety of tools but in this article we will consider [Flask](http://flask.pocoo.org/), [FastAPI](https://fastapi.tiangolo.com/), and the [Django Rest Framework](http://www.django-rest-framework.org/).
@@ -132,6 +135,7 @@ REST APIs are ubiquitous in software engineering and possibly the most common ap
 ## WebAssembly API<a id="sec-1-3"></a>
 
 | Documentation | Flexibility | Maturity | Complexity |
+|---------------|-------------|----------|------------|
 | 5             | 8           | 3        | H          |
 
 ### CPython<a id="sec-1-3-1"></a>

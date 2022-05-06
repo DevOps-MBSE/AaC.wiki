@@ -19,6 +19,7 @@ To that end, this is an evaluation of several JavaScript diagramming libraries t
 Following is the criteria on which these libraries will be evaluated.
 
 | Criteria      | Question to answer                                                                                                                                                                                                                                    | Scale   |
+|---------------|-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|---------|
 | Documentation | What is the availability of technical documentation available for the specified approach? What is the quality of that documentation?                                                                                                                  | 1-10    |
 | Flexibility   | How much flexibility does the option allow for making changes and adapting to new information when we get feedback from users, etc.?                                                                                                                  | 1-10    |
 | Maturity      | How long has the project been in development? Will we run into issues that arise as a result of the project not having seen much use?                                                                                                                 | 1-10    |
@@ -28,6 +29,7 @@ Following is the criteria on which these libraries will be evaluated.
 ## React Diagrams<a id="sec-1-2"></a>
 
 | Documentation | Flexibility | Maturity | Complexity | License |
+|---------------|-------------|----------|------------|---------|
 | 5             | 8           | 6        | L          | Y       |
 
 -   Written in TypeScript
@@ -49,6 +51,7 @@ Following is the criteria on which these libraries will be evaluated.
 ## Eclipse Sprotty/Eclipse GLSP<a id="sec-1-3"></a>
 
 | Documentation | Flexibility | Maturity | Complexity | License |
+|---------------|-------------|----------|------------|---------|
 | 8             | 10          | 7        | 9          | ?       |
 
 -   Generic (doesn't depend on any IDE or client)
@@ -75,6 +78,7 @@ Following is the criteria on which these libraries will be evaluated.
 ## TLDraw<a id="sec-1-4"></a>
 
 | Documentation | Flexibility | Maturity | Complexity | License |
+|---------------|-------------|----------|------------|---------|
 | 4             | 7           | 3        | 5          | Y       |
 
 -   Has a VSCode extension
