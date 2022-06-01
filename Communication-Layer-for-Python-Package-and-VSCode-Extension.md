@@ -100,6 +100,7 @@ REST APIs are ubiquitous in software engineering and possibly the most common ap
     -   [Flask Homepage](https://palletsprojects.com/p/flask/)
         -   [Flask Documentation](https://flask.palletsprojects.com/en/2.1.x/)
         -   [GitHub: pallets/flask](https://github.com/pallets/flask)
+        -   [Snyk Security Report](https://snyk.io/vuln/pip:flask)
 
 ### FastAPI<a id="sec-1-2-2"></a>
 
@@ -116,6 +117,7 @@ REST APIs are ubiquitous in software engineering and possibly the most common ap
     -   [Build APIs with FastAPI](https://realpython.com/fastapi-python-web-apis/)
     -   [FastAPI Documentation](https://fastapi.tiangolo.com/)
     -   [GitHub: tiangolo/fastapi](https://github.com/tiangolo/fastapi)
+    -   [Snyk Security Report](https://snyk.io/vuln/pip:fastapi)
 
 ### Django Rest Framework<a id="sec-1-2-3"></a>
 
@@ -127,6 +129,7 @@ REST APIs are ubiquitous in software engineering and possibly the most common ap
 
     -   [REST API: Django Rest Framework](https://realpython.com/api-integration-in-python/#django-rest-framework)
     -   [Quickstart for Django Rest Framework](https://realpython.com/django-rest-framework-quick-start/)
+    -   [Snyk Security Report](https://snyk.io/vuln/django)
 
 ### General Resources<a id="sec-1-2-4"></a>
 
