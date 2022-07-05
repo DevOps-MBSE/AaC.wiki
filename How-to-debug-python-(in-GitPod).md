@@ -13,3 +13,6 @@ If you need to actually debug an `aac` command line execution:
 1. Be sure to give it a unique name.
 
 Now you can select that unique name from the debug screen and run the command in the debugger.
+
+Additionally, if you just want to run a test from the terminal you can use `nose2' followed by the "dot path" to the test file.
+For example:  `nose2 tests.lang.test_references`
