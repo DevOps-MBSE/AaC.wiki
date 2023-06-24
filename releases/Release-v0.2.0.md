@@ -2,7 +2,7 @@
 
 ## Breaking Changes
 
-### Plugins are defined using a specific plugin definition construct
+### Plugins are now defined using a specific plugin definition construct
 
 Associated PR: [#500](https://github.com/jondavid-black/AaC/pull/500)
 
@@ -272,11 +272,11 @@ plugin with contributions including definitions found in separate files.
 
 The next difference are the fields `definitionValidations` and
 `primitiveValidations`. These fields are used to specify, respectively, that the
-plugin contributes one or more definition or prmitive validations.
+plugin contributes one or more definition or primitive validations.
 
 Finally, we come to the `commands` field. In previous version of AaC, plugin
 commands were defined using `Behavior`s with a `BehaviorType` of `command`. In
-version 0.2.0, we opt for a more explicit approach. `PluginCommand`s are an
+version 0.2.0, we decided to opt for a more explicit approach. `PluginCommand`s are an
 additional `schema` provided by the core language and the structure is very
 similar to that of `Behavior` with the exception that some fields exist in both
 but have names more aligned with CLI commands - e.g. `helpText` as opposed to
