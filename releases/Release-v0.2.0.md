@@ -432,3 +432,13 @@ usecase:
 ### Active Context manager plugin and state file changes
 
 Associated PR: [#623](https://github.com/jondavid-black/AaC/pull/623)
+
+**What changed?**
+
+The `active-context` plugin had the `add-file`, `remove-file`, and `reset-context` commands removed.
+
+The state persistence between CLI commands maintained in the `state.json` file no longer tracks the definitions or files in the context.
+
+**Do these changes affect me?**
+
+This change shouldn't affect users. The removed data wasn't leveraged in a noticeable way for users.
