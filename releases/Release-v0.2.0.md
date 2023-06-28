@@ -294,6 +294,28 @@ mind, the core part of `Behavior`s - i.e. the `input`, `output`, and
 
 Associated PR: [#613](https://github.com/jondavid-black/AaC/pull/613), [#619](https://github.com/jondavid-black/AaC/pull/619)
 
+**What changed?**
+
+We've released the first official [AaC Style Guide][1] to aid users in
+developing consistent systems with the AaC language. The style guide is minimal
+in keeping with one of the primary goals that AaC be unopinionated. However,
+after a system grows sufficiently, a consistent naming style and similar
+conventions will be helpful in reasoning about the system being created.
+
+In addition to publishing the style guide, we have updated the core
+specification to conform to these guidelines.
+
+**Do these changes affect me?**
+
+These changes will affect everyone currently using AaC prior to version 0.2.0.
+
+**What do I need to do about it?**
+
+Refer to the [AaC Style guide][1] to see the changes made to root keys, enum
+values, etc. Update any references to core spec structures in your systems.
+Validation will also be a useful tool in knowing which values need to be updated
+to use the new style.
+
 ### The scope of imports change from definition-wide to file-wide
 
 Associated PR: [#612](https://github.com/jondavid-black/AaC/pull/612)
@@ -442,3 +464,6 @@ The state persistence between CLI commands maintained in the `state.json` file n
 **Do these changes affect me?**
 
 This change shouldn't affect users. The removed data wasn't leveraged in a noticeable way for users.
+
+
+[1]: https://jondavid-black.github.io/AaC/docs/user_guide/style_guide/
