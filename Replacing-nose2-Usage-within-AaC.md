@@ -4,41 +4,30 @@ The primary remnant, located in AaC/python/tests/test_aac/in_out/test_paths.py, 
 
 An example of pytest parametrization which I found on stack overflow and ran can be found here: https://stackoverflow.com/questions/32899/how-do-you-generate-dynamic-parameterized-unit-tests-in-python. It looks like this:
 
-`from parameterized import parameterized
-`
+```
+from parameterized import parameterized
 
-`class TestSequence(unittest.TestCase):
-`
+class TestSequence(unittest.TestCase):
 
-    `@parameterized.expand([
-`
 
-        `["foo", "a", "a",],
-`
+    @parameterized.expand([
+        ["foo", "a", "a",],
+        ["bar", "a", "b"],
+        ["lee", "b", "b"],
+    ])
+    def test_sequence(self, name, a, b):
 
-        `["bar", "a", "b"],
-`
-
-        `["lee", "b", "b"],
-`
-
-    `])
-`
-
-    `def test_sequence(self, name, a, b):
-`
-
-        `self.assertEqual(a,b)`
+        self.assertEqual(a,b)
+```
 
 Which will generate the tests:
 
-`test_sequence_0_foo (__main__.TestSequence) ... ok`
+```
+test_sequence_0_foo (__main__.TestSequence) ... ok
 
-`test_sequence_1_bar (__main__.TestSequence) ... FAIL`
+test_sequence_1_bar (__main__.TestSequence) ... FAIL
 
-`test_sequence_2_lee (__main__.TestSequence) ... ok`
-
- 
+test_sequence_2_lee (__main__.TestSequence) ... ok
 
 ======================================================================
 
@@ -57,6 +46,7 @@ Traceback (most recent call last):
     self.assertEqual(a,b)
 
 AssertionError: 'a' != 'b'
+```
 
 A further productive feature of nose2, which may not be noticeable in the codebase itself, is the ability to automatically locate tests and run then. Given that pytest has this ability and the AaC tests are already written and named in a manner which allows pytest to find and run them, this is not a feature of nose2 which needs to be retained.
 
