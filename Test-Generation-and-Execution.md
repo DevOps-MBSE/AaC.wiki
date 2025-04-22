@@ -13,7 +13,7 @@ In conclusion, AaC has good test code coverage. This initially started as happy 
 ## Execution
 AaC's test suite is "managed" via Tox: [User Guide - tox](https://tox.wiki/en/latest/user_guide.html). This allows for both local execution of the test suite through the IDE of choice or within the pipelines for automated runs. Tox will run all of the found `test_*.py` files which house any internally generated and modified Pythonic unit tests. Tox will run all of the found `*.feature` files which house any internally generated and modified Behavior tests. Thus allowing a wider range of test cases and testing methods to be utilized for establishing a reliable and robust tool. 
 
-Within the `tox.ini` configuration file we incorporate the two testing commands:
+Within a repository's [tox.ini](https://github.com/DevOps-MBSE/AaC/blob/ba74c39b3f6c01fb9d7c742c2908ed9a02c38565/python/tox.ini) configuration file we incorporate the two testing commands:
 ```
 python -m unittest
 behave
