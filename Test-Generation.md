@@ -1,0 +1,9 @@
+AaC unit testing focused on an ‘as utilized’ effort using happy path testing via the standard user usage mechanisms. This carried forward the IRAD basis of AaC to allow users to utilize early versions of the product while allowing AaC development to focus on rapid feature additions and modifications rather than bullet proofing software. Some key sad path testing was also included. Once AaC matured to a sufficient point the test coverage percentage was kept at a high value.
+
+As AaC development continued, additional sad path was added which was focused on common exceptions and exception handling. This enhanced the testing of normal usage mechanisms by testing the most common sad paths encountered by users passing in bad or unexpected inputs.
+
+To better support and enforce this team goal, the unit test template for gen-plugin was modified to stub out method reminders for happy path and sad path tests to promote better test development and test coverage as new functionality gets added to the tool. 
+
+In some cases there is additional detailed testing of a more typical ‘unit’ test variety. Furthermore, certain key code blocks within AaC are tested from different entry points. For instance, the parse_and_load and parse methods are tested from a more than one user entry point. This allows additional testing of those key code blocks to be exercised.
+
+In conclusion, AaC has good test code coverage. This initially started as happy path testing during early development. Code test coverage was augmented with sad path testing to establish baseline high coverage numbers. Enhancements of the unit testing strategy focused on common sad paths, exceptions, exceptions handling, and more robust testing of certain key common code blocks.
